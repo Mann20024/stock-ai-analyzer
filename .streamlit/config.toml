@@ -1,0 +1,17 @@
+# .streamlit/config.toml
+# Copy and paste this exactly
+
+[theme]
+primaryColor = "#7B8CDE"
+backgroundColor = "#131722"
+secondaryBackgroundColor = "#1e222d"
+textColor = "#D9D9D9"
+font = "sans serif"
+
+[server]
+maxUploadSize = 200
+enableCORS = false
+headless = true
+
+[browser]
+gatherUsageStats = false
